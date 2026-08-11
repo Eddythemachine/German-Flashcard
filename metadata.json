@@ -1,0 +1,6 @@
+{
+  "name": "German Flashcards",
+  "description": "Anki-style German spaced repetition flashcards app with CSV import, TTS audio, listen mode, system decks, and rich metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
